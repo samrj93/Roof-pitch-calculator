@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Apex Roof</string>
+    <string name="nav_pitch">Pitch</string>
+    <string name="nav_rafter">Rafter</string>
+    <string name="nav_truss">Truss</string>
+    <string name="action_settings">Units &amp; Preferences</string>
+    <string name="action_share">Share Specs</string>
+    <string name="action_hold">Hold</string>
+    <string name="action_release">Live</string>
+    <string name="action_zero">Zero</string>
+    <string name="action_reset_zero">Clear Zero</string>
+    <string name="action_apply_pitch">Use This Pitch</string>
+    <string name="mode_sensor">Level Sensor</string>
+    <string name="mode_calculate">Calculate</string>
+    <string name="sensor_unavailable_title">Tilt sensor unavailable</string>
+    <string name="sensor_unavailable_desc">This device does not expose a gravity or accelerometer sensor. Use the Calculate tab to enter rise, run, or degrees manually.</string>
+    <string name="share_rafter_subject">Apex Roof — Rafter Cut Sheet</string>
+    <string name="share_truss_subject">Apex Roof — Truss &amp; Material Estimate</string>
+</resources>

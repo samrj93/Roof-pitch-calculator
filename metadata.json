@@ -1,0 +1,6 @@
+{
+  "name": "Apex Roof",
+  "description": "Precision roof pitch inclinometer, rafter cutting calculator, and truss material estimator for roofers and framers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
